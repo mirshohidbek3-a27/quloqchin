@@ -1,0 +1,13 @@
+{
+  "name": "soniczone-store",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SonicZone headphone e-commerce website",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "dev": "vercel dev",
+    "deploy": "vercel --prod"
+  }
+}
